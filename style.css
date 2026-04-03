@@ -1,0 +1,351 @@
+
+
+:root {
+    --brown: #1b5f39;
+}
+
+main {
+    font-size: 1.6vw;
+    font-family: Helvetica;
+}
+
+.page {
+    margin-bottom: 3em !important;
+}
+
+.first-page {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    aspect-ratio: 1105 / 535;
+    margin: 0 5%;
+}
+
+.first-page h1 {
+    margin-top: 0;
+}
+
+.first-page .background-img {
+    position: absolute;
+
+    top: 0; right: 10%; left: 10%;
+    height: auto;
+    z-index: -1;
+    opacity: 0.2;
+}
+
+.first-page .background-img img {
+    width: 100%;
+}
+
+
+.second-page {
+    display: flex;
+    flex-direction: row-reverse;
+
+    gap: 5%;
+    margin: 0 5%;
+}
+
+.second-page .left-part {
+    position: relative;
+    width: 36%;
+}
+
+.second-page .left-part .logo {
+    height: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+.second-page .left-part .banner {
+    width: 100%;
+    border-radius: 0.5em;
+}
+
+.second-page .left-part .diagram {
+    display: none;
+    position: absolute;
+
+    height: 7em;
+    bottom: 0;
+    right: 0;
+}
+
+.second-page .left-part .subtext {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    line-height: 1.2em !important;
+
+}
+
+.second-page .left-part .diagram img {
+    height: 7em;
+}
+
+#percent-70 {
+    position: absolute;
+    bottom: 25%;
+    left: 18%;
+    color: white;
+}
+
+#percent-30 {
+    position: absolute;
+    top: 25%;
+    right: 25%;
+    transform: translateX(50%);
+    color: #00000085;
+}
+
+
+
+.second-page .right-part {
+    flex: 1;
+}
+
+.second-page .right-part h2 {
+    display: flex;
+    flex-direction: row;
+
+    margin-top: 0;
+    align-items: center;
+    width: max-content;
+    font-weight: 400;
+    font-size: 0.7em;
+    padding: 0.8em;
+    background-color: #dadbf1;
+    border-radius: 0.5em;
+    gap: 0.5em;
+}
+
+.second-page .right-part h2 img {
+    height: 1em;
+}
+
+.second-page .right-part .improve {
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.brown {
+    color: var(--brown);
+}
+
+.second-page .right-part .info {
+    margin-top: 1em;
+    font-size: 0.85em;
+    line-height: 1.7em;
+}
+
+.second-page .right-part .statistic, .second-page .left-part .subtext {
+    display: flex;
+    flex-direction: row;
+
+    margin-top: 1em;
+    font-size: 0.9em;
+    line-height: 1.5em;
+    gap: 1em;
+    background-color: #c7c9ea;
+    padding: 1em;
+    border-radius: 0.5em;
+}
+
+.second-page .right-part .statistic img, .second-page .left-part .subtext img {
+    height: 1.5em;
+}
+
+.third-page {
+    margin: 0 5%;
+}
+
+.third-page h2 {
+    font-size: 2em;
+}
+
+.third-page .table {
+    display: flex;
+    flex-direction: row;
+
+
+    justify-content: space-between;
+    gap: 2em;
+}
+
+.third-page .cell {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    border: 2px solid #c0c1d7;
+    border-radius: 0.5em;
+    overflow: hidden;
+}
+
+.third-page .cell .number {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: 600;
+    padding: 0.5em;
+    background-color: #dadbf1;
+}
+
+.third-page .cell .info {
+    padding: 1em;
+}
+
+.third-page .cell .info div {
+    margin: 0.5em 0;
+}
+
+.third-page .cell .title {
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.third-page .cell .range {
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.third-page .cell .description {
+    font-size: 0.8em;
+}
+
+
+
+
+.fourth-page {
+    display: flex;
+    flex-direction: row;
+
+
+    margin: 0 5%;
+}
+
+.fourth-page .left-part {
+    width: 40%;
+    padding: 1em;
+    color: white;
+    background-color: #1b5f39;
+    border-radius: 0.5em;
+}
+
+.fourth-page .left-part h2 {
+    font-size: 2em;
+    margin-top: 0;
+}
+
+.fourth-page .left-part .info {
+    font-size: 0.8em;
+    line-height: 1.3em;
+}
+
+
+.fourth-page .right-part ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.fourth-page .right-part li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    align-items: start;
+}
+
+.fourth-page .right-part img, .fourth-page .right-part svg {
+    height: 2em;
+}
+
+.fourth-page .right-part .item-title {
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.fourth-page .right-part .item-result {
+    font-size: 0.7em;
+}
+
+@media (max-width: 800px) {
+    main {
+        font-size: 3vw;
+    }
+
+    .second-page .right-part .improve,
+    .third-page h2,
+    .fourth-page .left-part h2 {
+        font-size: 1.9em !important;
+        text-align: center;
+    }
+
+    .first-page {
+        text-align: center;
+        aspect-ratio: 884/535;
+    }
+
+    .first-page .description {
+        font-size: 1em;
+
+    }
+
+    .first-page .background-img {
+        right: 0; left: 0;
+    }
+
+
+    .second-page {
+        flex-direction: column;
+    }
+
+    .second-page .left-part {
+        width: unset;
+    }
+
+    .second-page .left-part > img {
+        display: none;
+    }
+
+    .second-page .left-part .subtext {
+        position: relative;
+    }
+
+
+    .third-page .cell .title {
+        font-size: 1.3em;
+    }
+
+    .fourth-page {
+        flex-direction: column;
+    }
+
+    .fourth-page .left-part {
+        width: unset;
+        background-color: unset;
+        color: black;
+        padding: 0; 
+    }
+    
+    .fourth-page .left-part .info {
+        display: none;
+    }
+
+    .fourth-page .right-part ul {
+        margin: 0 auto;
+        padding: 0;
+        width: max-content;
+    }
+
+    .fourth-page .right-part li {
+        flex-direction: row;
+        gap: 1em;
+        width: max-content;
+    }
+
+
+}
